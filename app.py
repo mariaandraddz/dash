@@ -24,9 +24,16 @@ figura_boxplot = px.box(
 app = Dash(__name__)
 app.layout = html.Div([
     html.H1("Análise de dados do UCI Repository Heart Disease Dataset"),
-    dcc.Graph(figure=figura_histograma),
-    dcc.Graph(figure=figura_boxplot)
+    html.Div([
+        html.H2('Histograma de Idade'),
+        dcc.Graph(figure=figura_histograma),
+        ]),
+    html.Div([
+        html.H2('Boxplot de Idades'),
+        dcc.Graph(figure=figura_boxplot)
+        ])
 ])
+
 
 if __name__ == '__main__':
     app.run(debug=True)
