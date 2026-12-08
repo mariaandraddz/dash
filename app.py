@@ -8,8 +8,6 @@ dados = heart_disease.data.features.copy()
 dados["doenca"] = (heart_disease.data.targets["num"] > 0).astype(int)
 
 
-figura_boxplot = px.box(dados, x="doenca", y="age", color="doenca", title="Boxplot de Idades")
-
 figura_histograma = px.histogram(
     dados,
     x='age',
